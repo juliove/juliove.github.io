@@ -2,8 +2,7 @@
 **Computer Engineer | Technical Leader | Full Stack & Backend Developer**
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:julioveliz80@gmail.com)
-[![GitHub](https://shields.io)](https://github.com[tu-usuario])
+[![GitHub](https://shields.io)](https://github.com/juliove)
 
 ---
 
@@ -30,15 +29,6 @@ I have a proven track record managing cloud infrastructure on **Microsoft Azure*
 * **Enterprise RESTful API & Security (Roraima Devs):** Designed scalable REST APIs applying **Domain-Driven Design (DDD)**, **.NET 8**, and **Entity Framework Core** with sub-second response times. Integrated enterprise authentication via **Microsoft SAML** and **JWT**, backed by automated unit/integration testing and Swagger documentation.
 * **Cloud & Real Estate Ecosystems (Inversiones Hexasystems):** Led cross-functional teams to architect distributed systems on **Microsoft Azure** (Service Bus, API Gateway, Cosmos DB, OpenAI Integration) using **Docker** and microservices. Delivered end-to-end platforms for Real Estate Insurance, property management, and a high-security e-commerce social network for art galleries.
 * **High-Traffic & Diagnostic Platforms:** Engineered event ticketing platforms, real-time mining hardware monitoring systems, and cross-platform mobile diagnostic apps for field engineers.
-
----
-
-### 📂 Public Repositories
-*(Replace the links below with your actual repository URLs)*
-
-* **[Project Name 1](https://github.com[tu-usuario]/[nombre-repo-1])** – *Brief description of what this repository does (e.g., RESTful API built with Java Spring Boot / .NET 8).*
-* **[Project Name 2](https://github.com[tu-usuario]/[nombre-repo-2])** – *Brief description of your second public repository.*
-* **[Project Name 3](https://github.com[tu-usuario]/[nombre-repo-3])** – *Brief description of your third public repository.*
 
 ---
 
